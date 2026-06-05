@@ -1,0 +1,8 @@
+{
+  "basics":    { "id": "basics",    "name": "基础原理", "color": "#2C5F8E" },
+  "sequences": { "id": "sequences", "name": "成像序列", "color": "#1F7A7A" },
+  "clinical":  { "id": "clinical",  "name": "临床应用", "color": "#2D6A4F" },
+  "safety":    { "id": "safety",    "name": "安全规范", "color": "#B57A2C" },
+  "frontier":  { "id": "frontier",  "name": "前沿技术", "color": "#6B3FA0" },
+  "cases":     { "id": "cases",     "name": "案例分析", "color": "#B23A48" }
+}

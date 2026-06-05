@@ -1,0 +1,219 @@
+/* =============================================================
+ *  THE MR · QUARTERLY · Night Edition
+ *  Dark mode override — body.dark
+ *  ----------------------------------------------------------
+ *  Same editorial structure, inverted paper/ink values.
+ *  Cream paper becomes deep ink, ink becomes warm bone.
+ *  Amber stays warm.
+ * ============================================================= */
+
+body.dark {
+  /* Paper & ink (dark) */
+  --paper:        #131110;
+  --paper-2:      #1B1815;
+  --paper-3:      #221E19;
+  --paper-edge:   #2A2520;
+  --ink:          #F0E8D9;
+  --ink-soft:     #B5AB97;
+  --ink-mute:     #776C5A;
+  --ink-faint:    #4A4238;
+  --rule:         #F0E8D9;
+  --rule-soft:    rgba(240, 232, 217, 0.20);
+  --rule-faint:   rgba(240, 232, 217, 0.08);
+  --highlight:    #2A2418;
+
+  /* Editorial accents (warmer in dark) */
+  --amber:        #E89B3D;
+  --amber-2:      #D08A2C;
+  --amber-soft:   rgba(232, 155, 61, 0.14);
+  --amber-faint:  rgba(232, 155, 61, 0.06);
+  --forest:       #6FA48A;
+  --forest-soft:  rgba(111, 164, 138, 0.12);
+  --ochre:        #D9A04A;
+  --ochre-soft:   rgba(217, 160, 74, 0.10);
+
+  /* Category palette (warmer in dark) */
+  --cat-basics:    #6FAFE0;
+  --cat-sequences: #4FC4C4;
+  --cat-clinical:  #6FAE8A;
+  --cat-safety:    #D9A04A;
+  --cat-frontier:  #B085E0;
+  --cat-cases:     #E07788;
+
+  /* Background: deeper, with subtle warm noise */
+  background-color: var(--paper);
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='4'/><feColorMatrix values='0 0 0 0 0.91  0 0 0 0 0.87  0 0 0 0 0.80  0 0 0 0.05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+    radial-gradient(ellipse 130% 100% at 50% 0%, transparent 55%, rgba(0,0,0,0.4) 100%),
+    radial-gradient(ellipse 130% 100% at 50% 100%, transparent 55%, rgba(0,0,0,0.4) 100%);
+  color-scheme: dark;
+}
+
+/* Selection */
+body.dark ::selection { background: var(--ink); color: var(--paper); }
+
+/* Masthead */
+body.dark .site-header { background: var(--paper); }
+body.dark .site-header__inner { background: transparent; }
+body.dark .site-nav { background: var(--paper-2); }
+body.dark .header-search { border-bottom-color: var(--rule); }
+body.dark .header-search:focus-within { border-color: var(--amber); }
+body.dark .site-nav__link { border-right-color: var(--rule-soft); }
+body.dark .site-nav__link:hover,
+body.dark .site-nav__link.is-active { background: var(--ink); color: var(--paper); }
+body.dark .theme-toggle { border-color: var(--rule); color: var(--ink); }
+body.dark .theme-toggle:hover { background: var(--ink); color: var(--paper); }
+body.dark .menu-toggle { border-color: var(--rule); color: var(--ink); }
+
+/* Hero */
+body.dark .hero { background: var(--paper); }
+body.dark .hero__title { color: var(--ink); }
+body.dark .hero__title em,
+body.dark .hero__title-em { color: var(--amber); }
+body.dark .search-box__input {
+  border-color: var(--rule);
+  color: var(--ink);
+  background: transparent;
+}
+body.dark .search-box__input:focus {
+  border-color: var(--amber);
+  background: var(--paper-2);
+}
+body.dark .search-box__input::placeholder { color: var(--ink-mute); }
+
+/* Section heads & dividers */
+body.dark .section-head,
+body.dark .about-section__head,
+body.dark .page-header,
+body.dark .archive-year__head,
+body.dark .archive-toc { border-color: var(--rule); }
+
+/* Stats */
+body.dark .stats { border-color: var(--rule); }
+body.dark .stats__item { border-right-color: var(--rule); }
+body.dark .stats__num { color: var(--ink); }
+
+/* Cards */
+body.dark .card { border-color: var(--rule); background: var(--paper); }
+body.dark .card:hover { background: var(--paper-2); border-color: var(--ink); }
+body.dark .card__head,
+body.dark .card__meta,
+body.dark .card__footer { border-color: var(--rule-soft); }
+body.dark .card__title { color: var(--ink); }
+body.dark .card__excerpt { color: var(--ink-soft); }
+
+/* Latest list */
+body.dark .latest-list { border-top-color: var(--rule); }
+body.dark .latest-item { border-bottom-color: var(--rule-soft); }
+body.dark .latest-item:hover { background: var(--paper-2); }
+body.dark .latest-item__title { color: var(--ink); }
+
+/* Categories / departments */
+body.dark .cat-list,
+body.dark .value-grid,
+body.dark .team-grid,
+body.dark .about-contact,
+body.dark .friend-links {
+  border-top-color: var(--rule);
+  border-left-color: var(--rule);
+}
+body.dark .cat-card,
+body.dark .value-card,
+body.dark .team-card,
+body.dark .contact-card,
+body.dark .friend-link {
+  border-right-color: var(--rule);
+  border-bottom-color: var(--rule);
+  background: var(--paper);
+}
+body.dark .cat-card:hover,
+body.dark .value-card:hover,
+body.dark .team-card:hover,
+body.dark .friend-link:hover { background: var(--paper-2); }
+body.dark .cat-card__name,
+body.dark .value-card__name,
+body.dark .team-card__name,
+body.dark .contact-card__value,
+body.dark .friend-link__name { color: var(--ink); }
+body.dark .cat-card__head,
+body.dark .team-card__bio { border-color: var(--rule-soft); }
+
+/* CTA (back cover) */
+body.dark .cta { background: var(--ink); color: var(--paper); }
+body.dark .cta__title { color: var(--paper); }
+
+/* Tag / badge */
+body.dark .badge { background: var(--paper-2); color: var(--ink); border-color: var(--rule); }
+body.dark .tag { border-color: var(--rule-soft); color: var(--ink-soft); }
+body.dark .tag:hover { color: var(--amber); border-color: var(--amber); }
+body.dark .tag.is-active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* Avatar */
+body.dark .avatar { background: var(--paper-2); color: var(--ink); border-color: var(--rule); }
+
+/* Archive */
+body.dark .archive-item { border-bottom-color: var(--rule-soft); }
+body.dark .archive-item:hover { background: var(--paper-2); }
+body.dark .archive-item__title { color: var(--ink); }
+body.dark .archive-item__cat { color: var(--ink-soft); border-color: var(--rule-soft); }
+body.dark .archive-year__num { color: var(--ink); }
+
+/* Pagination */
+body.dark .pagination { border-top-color: var(--rule); }
+body.dark .pagination__btn { border-color: var(--rule-soft); color: var(--ink-soft); }
+body.dark .pagination__btn:hover:not(:disabled) { color: var(--amber); border-color: var(--amber); }
+body.dark .pagination__btn.is-active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* Filter bar */
+body.dark .filter-bar { border-color: var(--rule); }
+body.dark .filter-bar__divider { background: var(--rule); }
+
+/* Empty */
+body.dark .empty { background: var(--paper); border-color: var(--rule-soft); }
+body.dark .empty__title { color: var(--ink); }
+
+/* Reading progress */
+body.dark .read-progress { background: var(--amber); box-shadow: 0 0 12px rgba(216, 91, 71, 0.5); }
+
+/* Buttons */
+body.dark .btn--primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+body.dark .btn--primary:hover { background: var(--amber); border-color: var(--amber); }
+body.dark .btn--ghost { color: var(--ink); border-color: var(--rule); }
+body.dark .btn--ghost:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* Plate / figure (in articles, hero) */
+body.dark .plate { color: var(--ink); }
+
+/* Footer */
+body.dark .site-footer { background: var(--paper); border-top-color: var(--rule); }
+body.dark .site-footer::before { background: var(--rule-soft); }
+body.dark .site-footer__grid { border-bottom-color: var(--rule); }
+body.dark .site-footer__col h4 { color: var(--ink); border-bottom-color: var(--rule); }
+body.dark .site-footer__col a { color: var(--ink-soft); }
+body.dark .site-footer__col a:hover { color: var(--amber); }
+body.dark .site-footer__brand .site-logo__text { color: var(--ink); }
+body.dark .site-footer__brand p { color: var(--ink-soft); }
+
+/* Article page (overrides also in article.css, mirrored here for shared states) */
+body.dark .article-header { border-bottom-color: var(--rule); }
+body.dark .article-header__title { color: var(--ink); }
+body.dark .article-body { color: var(--ink); }
+body.dark .article-body p { color: var(--ink-soft); }
+body.dark .article-body h2,
+body.dark .article-body h3 { color: var(--ink); border-top-color: var(--rule); }
+body.dark .article-body blockquote { border-left-color: var(--amber); background: var(--paper-2); }
+body.dark .article-body code { background: var(--paper-2); color: var(--ink); }
+body.dark .article-body pre { background: var(--paper-2); border-color: var(--rule); }
+body.dark .article-toc { border-left-color: var(--rule); }
+body.dark .article-toc a:hover { color: var(--amber); }
+body.dark .article-toc a.is-active { color: var(--amber); border-left-color: var(--amber); }
+body.dark .author-card { background: var(--paper-2); }
+body.dark .author-card__name { color: var(--ink); }
+body.dark .article-nav__item { background: var(--paper); border-color: var(--rule); }
+body.dark .article-nav__item:hover { border-color: var(--amber); background: var(--paper-2); }
+body.dark .article-nav__title { color: var(--ink); }
+body.dark .article-related { border-top-color: var(--rule); }
+body.dark .article-tags { border-top-color: var(--rule); }
+body.dark .pullquote { border-color: var(--rule); color: var(--ink); }
+body.dark .pullquote::before { color: var(--amber); }
+body.dark .dropcap::first-letter { color: var(--amber); }

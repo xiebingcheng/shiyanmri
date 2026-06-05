@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="404 — 该期内容缺失,返回 THE MR·Q 磁共振学刊首页。">
+  <meta name="theme-color" content="#F1E9D6">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F1E9D6'/%3E%3Ctext x='50' y='72' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-weight='500' font-size='66' fill='%23A8201A'%3EM%3C/text%3E%3C/svg%3E">
+  <title>MISSING PLATE · 404 · THE MR·Q</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Public+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+
+  <style>
+    /* Page-specific 404 layout (kept inline to keep main.css clean) */
+    .notfound {
+      padding: 96px 0 128px;
+      position: relative;
+      overflow: hidden;
+    }
+    .notfound__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 96px;
+      align-items: center;
+    }
+    @media (max-width: 900px) {
+      .notfound__grid { grid-template-columns: 1fr; gap: 48px; }
+    }
+    .notfound__left { position: relative; }
+    .notfound__kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--amber);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      display: block;
+    }
+    .notfound__code {
+      font-family: var(--font-display);
+      font-size: clamp(120px, 22vw, 240px);
+      font-weight: 400;
+      font-style: italic;
+      font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1;
+      color: var(--amber);
+      letter-spacing: -0.04em;
+      line-height: 0.85;
+      margin-bottom: 24px;
+    }
+    .notfound__title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3.5vw, 44px);
+      font-weight: 500;
+      font-style: italic;
+      font-variation-settings: "opsz" 60, "SOFT" 80, "WONK" 1;
+      margin-bottom: 16px;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+    .notfound__desc {
+      font-family: var(--font-display);
+      font-size: clamp(18px, 1.5vw, 22px);
+      font-style: italic;
+      font-variation-settings: "opsz" 30, "SOFT" 80;
+      color: var(--ink-soft);
+      line-height: 1.5;
+      margin-bottom: 40px;
+      max-width: 44ch;
+    }
+    .notfound__right {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 24px;
+    }
+    .notfound__figure {
+      aspect-ratio: 4/3;
+      position: relative;
+      color: var(--ink);
+      border: 1px solid var(--rule);
+    }
+    .notfound__figure svg { width: 100%; height: 100%; }
+    .notfound__caption {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-mute);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      line-height: 1.6;
+      padding-top: 12px;
+      border-top: 1px solid var(--rule);
+    }
+    .notfound__caption em {
+      font-family: var(--font-display);
+      font-style: italic;
+      color: var(--amber);
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: 13px;
+      margin-right: 6px;
+    }
+    .notfound__search { margin-bottom: 24px; }
+    .notfound__actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .notfound__suggest-title {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-mute);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .notfound__links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <span class="masthead__meta">
+        <span id="mastheadVol">VOL · III</span>
+        <span class="masthead__meta-divider"></span>
+        <span>EST · MMXXIV</span>
+      </span>
+
+      <a class="site-logo" href="index.html" aria-label="返回首页">
+        <span class="site-logo__text">
+          <span>MR<em>·</em>Q</span>
+          <small>磁共振学刊 · THE MR QUARTERLY</small>
+        </span>
+      </a>
+
+      <div class="site-header__right">
+        <div class="header-search">
+          <svg class="header-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input class="header-search__input" type="search" placeholder="搜索文章、标签…" aria-label="搜索">
+        </div>
+
+        <button class="theme-toggle" aria-label="切换主题" aria-pressed="false" title="切换主题">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+
+        <button class="menu-toggle" aria-label="菜单" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a class="site-nav__link" href="index.html">EDITORIAL</a>
+        <a class="site-nav__link" href="articles.html">ARTICLES</a>
+        <a class="site-nav__link" href="archive.html">ARCHIVE</a>
+        <a class="site-nav__link" href="about.html">COLOPHON</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <a href="index.html">EDITORIAL</a>
+        <span class="breadcrumb__sep">/</span>
+        <span class="breadcrumb__current">MISSING PLATE</span>
+      </nav>
+
+      <div class="notfound">
+        <div class="notfound__grid">
+          <div class="notfound__left">
+            <span class="notfound__kicker">§ ERROR · 404 · NOT FOUND</span>
+            <div class="notfound__code">404</div>
+            <h1 class="notfound__title">这里没有磁共振信号</h1>
+            <p class="notfound__desc">
+              抱歉,您访问的页面已经消失、被移动,或者从未存在过。
+              您可以尝试下面的搜索,或者回到最新一期继续阅读。
+            </p>
+
+            <form class="notfound__search search-section" onsubmit="return MRIApp && (function(e){e.preventDefault();var v=this.querySelector('input').value.trim();if(v)location.href='articles.html?q='+encodeURIComponent(v);}).call(this,event)">
+              <div class="search-box">
+                <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input class="search-box__input" type="search" placeholder="搜索您想了解的内容…" aria-label="搜索">
+              </div>
+            </form>
+
+            <div class="notfound__actions">
+              <a class="btn btn--primary" href="index.html">返回卷首页</a>
+              <a class="btn btn--ghost" href="javascript:history.back()">← 上一期</a>
+            </div>
+
+            <div class="notfound__suggest-title">您可能感兴趣 · JUMP TO</div>
+            <div class="notfound__links">
+              <a class="tag" href="articles.html?cat=basics">基础原理</a>
+              <a class="tag" href="articles.html?cat=sequences">成像序列</a>
+              <a class="tag" href="articles.html?cat=clinical">临床应用</a>
+              <a class="tag" href="articles.html?cat=safety">安全规范</a>
+              <a class="tag" href="articles.html?cat=frontier">前沿技术</a>
+              <a class="tag" href="articles.html?cat=cases">案例分析</a>
+              <a class="tag" href="articles.html">所有文章</a>
+              <a class="tag" href="archive.html">文章归档</a>
+            </div>
+          </div>
+
+          <div class="notfound__right">
+            <div class="notfound__figure">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Frame -->
+                <rect x="6" y="6" width="388" height="288" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.3"/>
+
+                <!-- empty box with diagonal lines = missing plate -->
+                <line x1="20"  y1="20"  x2="380" y2="280" stroke="currentColor" stroke-width="0.4" opacity="0.2"/>
+                <line x1="380" y1="20"  x2="20"  y2="280" stroke="currentColor" stroke-width="0.4" opacity="0.2"/>
+
+                <!-- center crosshair with no signal -->
+                <g transform="translate(200, 150)">
+                  <line x1="-80" y1="0" x2="-12" y2="0" stroke="currentColor" stroke-width="0.6"/>
+                  <line x1="12"  y1="0" x2="80"  y2="0" stroke="currentColor" stroke-width="0.6"/>
+                  <line x1="0" y1="-80" x2="0" y2="-12" stroke="currentColor" stroke-width="0.6"/>
+                  <line x1="0" y1="12"  x2="0" y2="80"  stroke="currentColor" stroke-width="0.6"/>
+                  <circle r="6" fill="none" stroke="currentColor" stroke-width="0.8"/>
+                  <circle r="40" fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.3" stroke-dasharray="2 4"/>
+                  <circle r="80" fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.3" stroke-dasharray="2 4"/>
+                </g>
+
+                <!-- corner measurement marks -->
+                <g stroke="currentColor" stroke-width="0.6" opacity="0.4">
+                  <line x1="20" y1="20" x2="40" y2="20"/>
+                  <line x1="20" y1="20" x2="20" y2="40"/>
+                  <line x1="380" y1="20" x2="360" y2="20"/>
+                  <line x1="380" y1="20" x2="380" y2="40"/>
+                  <line x1="20" y1="280" x2="40" y2="280"/>
+                  <line x1="20" y1="280" x2="20" y2="260"/>
+                  <line x1="380" y1="280" x2="360" y2="280"/>
+                  <line x1="380" y1="280" x2="380" y2="260"/>
+                </g>
+
+                <!-- ghost signal traces -->
+                <g fill="none" stroke="#A8201A" stroke-width="0.6" opacity="0.3">
+                  <path d="M 40 200 Q 100 180 160 200 T 280 200 T 360 200"/>
+                  <path d="M 40 220 Q 100 200 160 220 T 280 220 T 360 220"/>
+                </g>
+
+                <!-- text: "NO SIGNAL" -->
+                <text x="200" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="0.3em" fill="currentColor" opacity="0.7">NO · SIGNAL</text>
+              </svg>
+            </div>
+            <div class="notfound__caption">
+              <em>Fig. ∅</em> The page you requested could not be reconstructed from k-space. Try another slice, or return to the masthead.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__col site-footer__brand">
+          <a class="site-logo" href="index.html">
+            <span class="site-logo__text">
+              <span>MR<em>·</em>Q</span>
+              <small>磁共振学刊</small>
+            </span>
+          </a>
+          <p>系统性整理磁共振成像的物理原理、扫描序列、临床应用与前沿技术,服务于影像医师、技师、研究者与医学生。</p>
+          <div class="site-footer__colophon">
+            <span class="site-footer__colophon-mark"></span>
+            <span>SET IN FRAUNCES &amp; PUBLIC SANS</span>
+          </div>
+        </div>
+        <div class="site-footer__col">
+          <h4>站点 · SECTIONS</h4>
+          <ul>
+            <li><a href="index.html">EDITORIAL · 卷首</a></li>
+            <li><a href="articles.html">ARTICLES · 全部文章</a></li>
+            <li><a href="archive.html">ARCHIVE · 归档</a></li>
+            <li><a href="about.html">COLOPHON · 版权页</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>分类 · DEPARTMENTS</h4>
+          <ul>
+            <li><a href="articles.html?cat=basics">基础原理</a></li>
+            <li><a href="articles.html?cat=sequences">成像序列</a></li>
+            <li><a href="articles.html?cat=clinical">临床应用</a></li>
+            <li><a href="articles.html?cat=safety">安全规范</a></li>
+            <li><a href="articles.html?cat=frontier">前沿技术</a></li>
+            <li><a href="articles.html?cat=cases">案例分析</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>资源 · RESOURCES</h4>
+          <ul>
+            <li><a href="rss.xml">RSS · 订阅源</a></li>
+            <li><a href="sitemap.xml">SITEMAP · 站点地图</a></li>
+            <li><a href="404.html">找不到内容?</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <div>© <span id="year"></span> THE MR·Q · 内容仅供学习参考,不构成医疗建议。</div>
+        <div>Set in <a href="https://fonts.google.com/specimen/Fraunces" rel="noopener">Fraunces</a> &amp; <a href="https://fonts.google.com/specimen/Public+Sans" rel="noopener">Public Sans</a> · Built with 原生 HTML · CSS · JavaScript</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

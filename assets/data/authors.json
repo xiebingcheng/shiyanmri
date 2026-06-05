@@ -1,0 +1,8 @@
+{
+  "editor": { "name": "MRI 编辑部",   "avatar": "编" },
+  "lin":    { "name": "林川 主任医师", "avatar": "林" },
+  "zhao":   { "name": "赵琦 副主任",   "avatar": "赵" },
+  "he":     { "name": "何潇 主治",     "avatar": "何" },
+  "wang":   { "name": "王雪 技师长",   "avatar": "王" },
+  "chen":   { "name": "陈思 博士",     "avatar": "陈" }
+}

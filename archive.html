@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="THE MR·Q — 文章归档页,按年份和月份倒序展示所有已发布文章。">
+  <meta name="theme-color" content="#F1E9D6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F1E9D6'/%3E%3Ctext x='50' y='72' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-weight='500' font-size='66' fill='%23A8201A'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="MR·Q RSS" href="rss.xml">
+  <link rel="canonical" href="https://mri-station.example/archive.html">
+  <title>ARCHIVE · 文章归档 · THE MR·Q</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Public+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <span class="masthead__meta">
+        <span id="mastheadVol">VOL · III</span>
+        <span class="masthead__meta-divider"></span>
+        <span>EST · MMXXIV</span>
+      </span>
+
+      <a class="site-logo" href="index.html" aria-label="返回首页">
+        <span class="site-logo__text">
+          <span>MR<em>·</em>Q</span>
+          <small>磁共振学刊 · THE MR QUARTERLY</small>
+        </span>
+      </a>
+
+      <div class="site-header__right">
+        <div class="header-search">
+          <svg class="header-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input class="header-search__input" type="search" placeholder="搜索文章、标签…" aria-label="搜索">
+        </div>
+
+        <button class="theme-toggle" aria-label="切换主题" aria-pressed="false" title="切换主题">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+
+        <button class="menu-toggle" aria-label="菜单" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a class="site-nav__link" href="index.html">EDITORIAL</a>
+        <a class="site-nav__link" href="articles.html">ARTICLES</a>
+        <a class="site-nav__link" href="archive.html">ARCHIVE</a>
+        <a class="site-nav__link" href="about.html">COLOPHON</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <a href="index.html">EDITORIAL</a>
+        <span class="breadcrumb__sep">/</span>
+        <span class="breadcrumb__current">ARCHIVE</span>
+      </nav>
+
+      <header class="page-header">
+        <span class="page-header__eyebrow">§ ARCHIVE</span>
+        <h1 class="page-header__title">文章 <em>归档</em></h1>
+        <p class="page-header__desc">按时间倒序浏览所有已发布文章,共 <strong id="archiveTotal">0</strong> 篇,涵盖 <strong id="archiveYears">0</strong> 个年份。
+        每一卷代表一次完整的扫描周期。</p>
+      </header>
+
+      <!-- 年份快捷导航 -->
+      <nav class="archive-toc" id="archiveToc" aria-label="年份快捷导航">
+        <span class="archive-toc__label">快速跳转 · JUMP TO:</span>
+      </nav>
+
+      <!-- 归档列表 -->
+      <div id="archiveContent"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__col site-footer__brand">
+          <a class="site-logo" href="index.html">
+            <span class="site-logo__text">
+              <span>MR<em>·</em>Q</span>
+              <small>磁共振学刊</small>
+            </span>
+          </a>
+          <p>系统性整理磁共振成像的物理原理、扫描序列、临床应用与前沿技术,服务于影像医师、技师、研究者与医学生。</p>
+          <div class="site-footer__colophon">
+            <span class="site-footer__colophon-mark"></span>
+            <span>SET IN FRAUNCES &amp; PUBLIC SANS</span>
+          </div>
+        </div>
+        <div class="site-footer__col">
+          <h4>站点 · SECTIONS</h4>
+          <ul>
+            <li><a href="index.html">EDITORIAL · 卷首</a></li>
+            <li><a href="articles.html">ARTICLES · 全部文章</a></li>
+            <li><a href="archive.html">ARCHIVE · 归档</a></li>
+            <li><a href="about.html">COLOPHON · 版权页</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>分类 · DEPARTMENTS</h4>
+          <ul>
+            <li><a href="articles.html?cat=basics">基础原理</a></li>
+            <li><a href="articles.html?cat=sequences">成像序列</a></li>
+            <li><a href="articles.html?cat=clinical">临床应用</a></li>
+            <li><a href="articles.html?cat=safety">安全规范</a></li>
+            <li><a href="articles.html?cat=frontier">前沿技术</a></li>
+            <li><a href="articles.html?cat=cases">案例分析</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>资源 · RESOURCES</h4>
+          <ul>
+            <li><a href="rss.xml">RSS · 订阅源</a></li>
+            <li><a href="sitemap.xml">SITEMAP · 站点地图</a></li>
+            <li><a href="404.html">找不到内容?</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <div>© <span id="year"></span> THE MR·Q · 内容仅供学习参考,不构成医疗建议。</div>
+        <div>Set in <a href="https://fonts.google.com/specimen/Fraunces" rel="noopener">Fraunces</a> &amp; <a href="https://fonts.google.com/specimen/Public+Sans" rel="noopener">Public Sans</a> · Built with 原生 HTML · CSS · JavaScript</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/archive.js"></script>
+</body>
+</html>

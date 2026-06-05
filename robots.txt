@@ -1,0 +1,9 @@
+# robots.txt for MRI 专题站
+# https://mri-station.example/
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# 站点地图
+Sitemap: https://mri-station.example/sitemap.xml

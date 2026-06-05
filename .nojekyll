@@ -1,0 +1,2 @@
+# 告诉 GitHub Pages 不要跑 Jekyll
+# (我们的 site 是纯静态,不需要 Jekyll 构建)

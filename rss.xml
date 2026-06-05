@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>THE MR·Q · 磁共振学刊</title>
+    <link>https://mri-station.example/</link>
+    <description>系统性整理磁共振成像的物理原理、扫描序列、临床应用与前沿技术。</description>
+    <language>zh-CN</language>
+    <copyright>© 2024-2026 THE MR·Q</copyright>
+    <lastBuildDate>Thu, 04 Jun 2026 16:53:47 +0000</lastBuildDate>
+    <atom:link href="https://mri-station.example/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>肝细胞癌的 MRI 强化模式</title>
+      <link>https://mri-station.example/articles/hcc-enhancement-patterns.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/hcc-enhancement-patterns.html</guid>
+      <pubDate>Mon, 06 Oct 2025 00:00:00 +0800</pubDate>
+      <category>案例分析</category>
+      <description>&amp;quot;快进快出&amp;quot;、廓清模式、肝细胞特异期——LI-RADS 分类下的典型与不典型 HCC。</description>
+    </item>
+    <item>
+      <title>多发性硬化的脑部 MRI 演变</title>
+      <link>https://mri-station.example/articles/ms-evolution-case.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/ms-evolution-case.html</guid>
+      <pubDate>Thu, 18 Sep 2025 00:00:00 +0800</pubDate>
+      <category>案例分析</category>
+      <description>从首发孤立综合征到确诊 RRMS,一例患者三年间的影像变化与鉴别要点。</description>
+    </item>
+    <item>
+      <title>前交叉韧带撕裂的 MRI 征象</title>
+      <link>https://mri-station.example/articles/acl-tear-signs.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/acl-tear-signs.html</guid>
+      <pubDate>Sun, 31 Aug 2025 00:00:00 +0800</pubDate>
+      <category>案例分析</category>
+      <description>直接征象、间接征象、合并损伤——ACL 撕裂的系统化阅片清单。</description>
+    </item>
+    <item>
+      <title>不典型脑膜瘤 MRI 表现一例</title>
+      <link>https://mri-station.example/articles/atypical-meningioma-case.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/atypical-meningioma-case.html</guid>
+      <pubDate>Wed, 13 Aug 2025 00:00:00 +0800</pubDate>
+      <category>案例分析</category>
+      <description>囊变、坏死、不典型强化——一例最终病理证实为 WHO II 级的脑膜瘤影像回顾。</description>
+    </item>
+    <item>
+      <title>定量 MRI:从图像到数字</title>
+      <link>https://mri-station.example/articles/quantitative-mri.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/quantitative-mri.html</guid>
+      <pubDate>Sat, 26 Jul 2025 00:00:00 +0800</pubDate>
+      <category>前沿技术</category>
+      <description>T1、T2、PD、ADC、QSM……参数图谱让 MRI 从主观对比走向客观定量。</description>
+    </item>
+    <item>
+      <title>实时 MRI 与介入放射学</title>
+      <link>https://mri-station.example/articles/real-time-intervention-mri.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/real-time-intervention-mri.html</guid>
+      <pubDate>Tue, 08 Jul 2025 00:00:00 +0800</pubDate>
+      <category>前沿技术</category>
+      <description>开放式磁体、极速成像、器械兼容性——iMRI 把诊断磁共振带入治疗现场。</description>
+    </item>
+    <item>
+      <title>人工智能辅助 MRI 诊断</title>
+      <link>https://mri-station.example/articles/ai-assisted-mri.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/ai-assisted-mri.html</guid>
+      <pubDate>Fri, 20 Jun 2025 00:00:00 +0800</pubDate>
+      <category>前沿技术</category>
+      <description>从图像重建到病灶检测,从协议优化到报告生成——AI 正在重塑 MRI 流程的每个环节。</description>
+    </item>
+    <item>
+      <title>7T 超高场 MRI 的临床前景</title>
+      <link>https://mri-station.example/articles/7t-ultra-high-field.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/7t-ultra-high-field.html</guid>
+      <pubDate>Mon, 02 Jun 2025 00:00:00 +0800</pubDate>
+      <category>前沿技术</category>
+      <description>更高信噪比、更精细结构,代价是 SAR、伪影与高昂成本——7T 离临床还有多远?</description>
+    </item>
+    <item>
+      <title>儿童 MRI 检查的镇静与监护</title>
+      <link>https://mri-station.example/articles/pediatric-mri-sedation.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/pediatric-mri-sedation.html</guid>
+      <pubDate>Wed, 14 May 2025 00:00:00 +0800</pubDate>
+      <category>安全规范</category>
+      <description>水合氯醛、右美托咪定、家长陪伴——儿童 MRI 不只是&amp;quot;小一号的扫描&amp;quot;。</description>
+    </item>
+    <item>
+      <title>钆对比剂不良反应及处理</title>
+      <link>https://mri-station.example/articles/gadolinium-safety.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/gadolinium-safety.html</guid>
+      <pubDate>Sat, 26 Apr 2025 00:00:00 +0800</pubDate>
+      <category>安全规范</category>
+      <description>NSF、GBCA 分类、肾功不全患者策略——钆剂使用前必须知道的事。</description>
+    </item>
+    <item>
+      <title>幽闭恐惧症患者的应对策略</title>
+      <link>https://mri-station.example/articles/claustrophobia-handling.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/claustrophobia-handling.html</guid>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0800</pubDate>
+      <category>安全规范</category>
+      <description>从心理疏导到药物镇静,从开放式设备到短腔磁体,如何让更多患者顺利完成检查。</description>
+    </item>
+    <item>
+      <title>MRI 检查禁忌症与安全筛查</title>
+      <link>https://mri-station.example/articles/mri-contraindications.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/mri-contraindications.html</guid>
+      <pubDate>Fri, 21 Mar 2025 00:00:00 +0800</pubDate>
+      <category>安全规范</category>
+      <description>铁磁性植入物、电子设备、幽闭恐惧——MRI 安全筛查的标准化流程与盲区。</description>
+    </item>
+    <item>
+      <title>乳腺 MRI 筛查与诊断</title>
+      <link>https://mri-station.example/articles/breast-mri-screening.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/breast-mri-screening.html</guid>
+      <pubDate>Mon, 03 Mar 2025 00:00:00 +0800</pubDate>
+      <category>临床应用</category>
+      <description>BI-RADS-MRI 解读、动态增强曲线、弥散加权——乳腺 MRI 的标准化与个体化平衡。</description>
+    </item>
+    <item>
+      <title>关节 MRI:半月板与韧带</title>
+      <link>https://mri-station.example/articles/knee-mri-meniscus.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/knee-mri-meniscus.html</guid>
+      <pubDate>Thu, 13 Feb 2025 00:00:00 +0800</pubDate>
+      <category>临床应用</category>
+      <description>半月板分级、ACL/PCL 损伤征象、软骨评估——膝关节 MRI 阅片要点。</description>
+    </item>
+    <item>
+      <title>腹部 MRI 肝脏成像要点</title>
+      <link>https://mri-station.example/articles/liver-mri-keypoints.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/liver-mri-keypoints.html</guid>
+      <pubDate>Sun, 26 Jan 2025 00:00:00 +0800</pubDate>
+      <category>临床应用</category>
+      <description>DWI、动态增强、肝细胞特异期对比剂——肝脏 MRI 的多参数综合判断。</description>
+    </item>
+    <item>
+      <title>心脏 MRI 在心肌病中的应用</title>
+      <link>https://mri-station.example/articles/cardiac-mri-cmp.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/cardiac-mri-cmp.html</guid>
+      <pubDate>Wed, 08 Jan 2025 00:00:00 +0800</pubDate>
+      <category>临床应用</category>
+      <description>LGE、T1 mapping、T2 mapping、ECV——心脏 MRI 已成为心肌病诊断与随访的核心工具。</description>
+    </item>
+    <item>
+      <title>脊柱 MRI:椎间盘与神经根</title>
+      <link>https://mri-station.example/articles/spine-mri-disc.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/spine-mri-disc.html</guid>
+      <pubDate>Tue, 10 Dec 2024 00:00:00 +0800</pubDate>
+      <category>临床应用</category>
+      <description>椎间盘突出、神经根受压、Modic 改变——阅片时应该重点关注什么?</description>
+    </item>
+    <item>
+      <title>脑部 MRI 常规检查规范</title>
+      <link>https://mri-station.example/articles/brain-mri-protocol.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/brain-mri-protocol.html</guid>
+      <pubDate>Fri, 22 Nov 2024 00:00:00 +0800</pubDate>
+      <category>临床应用</category>
+      <description>从急性卒中到慢性退行性病变,脑部 MRI 协议该如何设计?关键序列的取舍逻辑。</description>
+    </item>
+    <item>
+      <title>磁共振波谱 (MRS) 入门</title>
+      <link>https://mri-station.example/articles/mr-spectroscopy.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/mr-spectroscopy.html</guid>
+      <pubDate>Mon, 04 Nov 2024 00:00:00 +0800</pubDate>
+      <category>成像序列</category>
+      <description>从化学位移到代谢物定量,MRS 让我们&amp;quot;看见&amp;quot;组织代谢,而不是仅仅看见结构。</description>
+    </item>
+    <item>
+      <title>磁共振血管成像 (MRA) 概述</title>
+      <link>https://mri-station.example/articles/mra-overview.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/mra-overview.html</guid>
+      <pubDate>Wed, 16 Oct 2024 00:00:00 +0800</pubDate>
+      <category>成像序列</category>
+      <description>TOF、PC、CE-MRA、4D Flow——血管成像的多种实现方式与适用范围。</description>
+    </item>
+    <item>
+      <title>回波平面成像 (EPI) 与扩散张量</title>
+      <link>https://mri-station.example/articles/epi-dti.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/epi-dti.html</guid>
+      <pubDate>Sat, 28 Sep 2024 00:00:00 +0800</pubDate>
+      <category>成像序列</category>
+      <description>毫秒级单次成像的能力,带来了 DTI、fMRI 等功能性应用,也带来了独有的伪影挑战。</description>
+    </item>
+    <item>
+      <title>快速自旋回波 (FSE/TSE) 加速技术</title>
+      <link>https://mri-station.example/articles/fast-spin-echo.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/fast-spin-echo.html</guid>
+      <pubDate>Tue, 10 Sep 2024 00:00:00 +0800</pubDate>
+      <category>成像序列</category>
+      <description>回波链长度、ETL、SPACE、3D-TSE——提速的代价是哪些伪影与对比度变化?</description>
+    </item>
+    <item>
+      <title>梯度回波序列 (GRE) 原理</title>
+      <link>https://mri-station.example/articles/gradient-echo.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/gradient-echo.html</guid>
+      <pubDate>Fri, 23 Aug 2024 00:00:00 +0800</pubDate>
+      <category>成像序列</category>
+      <description>FLASH、SPGR、FFE——同一种思想的不同实现,以及它们各自的临床偏好。</description>
+    </item>
+    <item>
+      <title>自旋回波序列 (SE) 详解</title>
+      <link>https://mri-station.example/articles/spin-echo.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/spin-echo.html</guid>
+      <pubDate>Mon, 05 Aug 2024 00:00:00 +0800</pubDate>
+      <category>成像序列</category>
+      <description>最经典也是最基础的脉冲序列,理解 SE 就理解了 MRI 一半的扫描逻辑。</description>
+    </item>
+    <item>
+      <title>傅里叶变换在 MRI 中的应用</title>
+      <link>https://mri-station.example/articles/fourier-transform-mri.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/fourier-transform-mri.html</guid>
+      <pubDate>Thu, 18 Jul 2024 00:00:00 +0800</pubDate>
+      <category>基础原理</category>
+      <description>k 空间、采样轨迹、欠采样重建——MRI 的数学骨架。理解它,才能真正理解现代成像技术。</description>
+    </item>
+    <item>
+      <title>射频脉冲与信号激发</title>
+      <link>https://mri-station.example/articles/rf-pulse-excitation.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/rf-pulse-excitation.html</guid>
+      <pubDate>Thu, 27 Jun 2024 00:00:00 +0800</pubDate>
+      <category>基础原理</category>
+      <description>从硬脉冲到选择性脉冲,从小角度到大翻转角——RF 在 MRI 中到底做了什么?</description>
+    </item>
+    <item>
+      <title>梯度磁场与空间编码</title>
+      <link>https://mri-station.example/articles/gradient-encoding.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/gradient-encoding.html</guid>
+      <pubDate>Sun, 09 Jun 2024 00:00:00 +0800</pubDate>
+      <category>基础原理</category>
+      <description>频率编码、相位编码、层面选择——三大梯度如何一步步把磁化矢量变成像素矩阵。</description>
+    </item>
+    <item>
+      <title>T1 与 T2 加权成像的差异</title>
+      <link>https://mri-station.example/articles/t1-t2-weighted.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/t1-t2-weighted.html</guid>
+      <pubDate>Tue, 21 May 2024 00:00:00 +0800</pubDate>
+      <category>基础原理</category>
+      <description>TR、TE、翻转角如何决定图像对比度?临床阅片必须吃透的加权序列核心概念。</description>
+    </item>
+    <item>
+      <title>核磁共振物理基础:从氢原子到图像</title>
+      <link>https://mri-station.example/articles/nuclear-mr-physics.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/nuclear-mr-physics.html</guid>
+      <pubDate>Fri, 03 May 2024 00:00:00 +0800</pubDate>
+      <category>基础原理</category>
+      <description>自旋、磁化矢量、拉莫尔频率、弛豫过程——一次搞懂 MRI 背后的量子力学与宏观磁化行为。</description>
+    </item>
+    <item>
+      <title>MRI 磁共振成像:原理概述</title>
+      <link>https://mri-station.example/articles/mri-principle-overview.html</link>
+      <guid isPermaLink="true">https://mri-station.example/articles/mri-principle-overview.html</guid>
+      <pubDate>Fri, 12 Apr 2024 00:00:00 +0800</pubDate>
+      <category>基础原理</category>
+      <description>从氢原子核在外加磁场中的共振现象,到梯度编码与傅里叶重建,系统性梳理 MRI 成像的物理基础。</description>
+    </item>
+  </channel>
+</rss>

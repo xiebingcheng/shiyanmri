@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="THE MR·Q — A journal of magnetic resonance imaging. 覆盖 MRI 物理原理、成像序列、临床应用、安全规范与前沿技术的专业医学影像内容平台。">
+  <meta name="keywords" content="MRI, 磁共振, 医学影像, 核磁共振, T1加权, T2加权, 脉冲序列, 临床应用">
+  <meta name="theme-color" content="#F1E9D6">
+  <meta property="og:title" content="THE MR·Q · 磁共振学刊">
+  <meta property="og:description" content="从物理原理到临床应用,系统化学习磁共振成像">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F1E9D6'/%3E%3Ctext x='50' y='72' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-weight='500' font-size='66' fill='%23A8201A'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="MR·Q RSS" href="rss.xml">
+  <link rel="canonical" href="https://mri-station.example/">
+  <title>THE MR·Q · 磁共振学刊 · A Journal of Magnetic Resonance Imaging</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Public+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="preload" href="assets/js/common.js" as="script">
+</head>
+<body>
+
+  <!-- 顶部阅读进度条(详情页用,首页隐藏) -->
+  <div class="read-progress" id="readProgress" hidden></div>
+
+  <!-- 顶部刊头 -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <span class="masthead__meta">
+        <span id="mastheadVol">VOL · III</span>
+        <span class="masthead__meta-divider"></span>
+        <span>EST · MMXXIV</span>
+      </span>
+
+      <a class="site-logo" href="index.html" aria-label="返回首页">
+        <span class="site-logo__text">
+          <span>MR<em>·</em>Q</span>
+          <small>磁共振学刊 · THE MR QUARTERLY</small>
+        </span>
+      </a>
+
+      <div class="site-header__right">
+        <div class="header-search">
+          <svg class="header-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input class="header-search__input" type="search" placeholder="搜索文章、标签…" aria-label="搜索">
+        </div>
+
+        <button class="theme-toggle" aria-label="切换主题" aria-pressed="false" title="切换主题">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+
+        <button class="menu-toggle" aria-label="菜单" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a class="site-nav__link" href="index.html">EDITORIAL</a>
+        <a class="site-nav__link" href="articles.html">ARTICLES</a>
+        <a class="site-nav__link" href="archive.html">ARCHIVE</a>
+        <a class="site-nav__link" href="about.html">COLOPHON</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero · 卷首语 -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <span class="kicker hero__eyebrow reveal" data-delay="1">EDITORIAL · IN THIS ISSUE</span>
+
+          <h1 class="hero__title">
+            <span class="headline-reveal reveal" data-delay="2"><span>探索</span></span>
+            <span class="headline-reveal reveal" data-delay="3"><span><em>磁共振</em></span></span>
+            <span class="headline-reveal reveal" data-delay="4"><span>的物理与</span></span>
+            <span class="headline-reveal reveal" data-delay="5"><span>临床之美</span></span>
+          </h1>
+
+          <p class="hero__desc reveal" data-delay="6">
+            从氢原子核的进动到临床诊断的像素 — 这里系统性梳理 MRI 的物理原理、成像序列、临床应用与前沿技术,
+            面向影像医师、技师、研究者与医学生。
+          </p>
+
+          <form class="hero__search reveal" data-delay="7" role="search" onsubmit="return MRIApp && (function(e){e.preventDefault();var v=this.querySelector('input').value.trim();if(v)location.href='articles.html?q='+encodeURIComponent(v);}).call(this,event)">
+            <div class="search-box">
+              <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input class="search-box__input" type="search" placeholder="搜索 T1 加权、扩散张量、心脏 MRI…" aria-label="站内搜索">
+            </div>
+          </form>
+
+          <div class="hero__suggest reveal" data-delay="8">
+            <span class="text-mute">热门:</span>
+            <a class="tag" href="articles.html?q=T1">T1 加权</a>
+            <a class="tag" href="articles.html?q=扩散">扩散张量</a>
+            <a class="tag" href="articles.html?q=心脏">心脏 MRI</a>
+            <a class="tag" href="articles.html?q=AI">AI 辅助</a>
+            <a class="tag" href="articles.html?q=钆">钆对比剂</a>
+          </div>
+        </div>
+
+        <div class="hero__figure-wrap reveal" data-delay="4">
+          <div class="hero__figure">
+            <svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- outer bore rings -->
+              <circle cx="240" cy="240" r="220" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.4"/>
+              <circle cx="240" cy="240" r="200" fill="none" stroke="currentColor" stroke-width="0.8"/>
+              <circle cx="240" cy="240" r="180" fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.3"/>
+              <circle cx="240" cy="240" r="120" fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.3" stroke-dasharray="2 4"/>
+              <circle cx="240" cy="240" r="80"  fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.3" stroke-dasharray="2 4"/>
+
+              <!-- tick marks around outer edge (every 15°) -->
+              <g stroke="currentColor" stroke-linecap="square">
+                <line x1="240" y1="14"  x2="240" y2="30"  stroke-width="1.2"/>
+                <line x1="240" y1="450" x2="240" y2="466" stroke-width="1.2"/>
+                <line x1="14"  y1="240" x2="30"  y2="240" stroke-width="1.2"/>
+                <line x1="450" y1="240" x2="466" y2="240" stroke-width="1.2"/>
+              </g>
+              <g stroke="currentColor" stroke-width="0.6" opacity="0.5" stroke-linecap="square">
+                <line x1="361" y1="55"  x2="354" y2="68"/>
+                <line x1="425" y1="119" x2="412" y2="126"/>
+                <line x1="425" y1="361" x2="412" y2="354"/>
+                <line x1="361" y1="425" x2="354" y2="412"/>
+                <line x1="119" y1="425" x2="126" y2="412"/>
+                <line x1="55"  y1="361" x2="68"  y2="354"/>
+                <line x1="55"  y1="119" x2="68"  y2="126"/>
+                <line x1="119" y1="55"  x2="126" y2="68"/>
+              </g>
+              <g stroke="currentColor" stroke-width="0.4" opacity="0.3" stroke-linecap="square">
+                <line x1="305" y1="25"  x2="301" y2="38"/>
+                <line x1="395" y1="85"  x2="382" y2="92"/>
+                <line x1="455" y1="175" x2="442" y2="178"/>
+                <line x1="455" y1="305" x2="442" y2="302"/>
+                <line x1="395" y1="395" x2="382" y2="388"/>
+                <line x1="305" y1="455" x2="301" y2="442"/>
+                <line x1="175" y1="455" x2="178" y2="442"/>
+                <line x1="85"  y1="395" x2="92"  y2="388"/>
+                <line x1="25"  y1="305" x2="38"  y2="302"/>
+                <line x1="25"  y1="175" x2="38"  y2="178"/>
+                <line x1="85"  y1="85"  x2="92"  y2="92"/>
+                <line x1="175" y1="25"  x2="178" y2="38"/>
+              </g>
+
+              <!-- rotating B-field curves -->
+              <g class="hero__field" fill="none" stroke="currentColor" stroke-linecap="round">
+                <path d="M 70 240 Q 240 100 410 240" stroke-width="0.6" opacity="0.45"/>
+                <path d="M 70 240 Q 240 380 410 240" stroke-width="0.6" opacity="0.45"/>
+                <path d="M 90 240 Q 240 150 390 240" stroke-width="0.4" opacity="0.30"/>
+                <path d="M 90 240 Q 240 330 390 240" stroke-width="0.4" opacity="0.30"/>
+                <path d="M 110 240 Q 240 200 370 240" stroke-width="0.4" opacity="0.22"/>
+                <path d="M 110 240 Q 240 280 370 240" stroke-width="0.4" opacity="0.22"/>
+                <path d="M 70 240 Q 130 180 240 200 Q 350 220 410 240" stroke-width="0.4" opacity="0.18"/>
+                <path d="M 70 240 Q 130 300 240 280 Q 350 260 410 240" stroke-width="0.4" opacity="0.18"/>
+              </g>
+
+              <!-- coordinate axes (very faint) -->
+              <g stroke="currentColor" stroke-width="0.4" opacity="0.2" stroke-dasharray="2 6">
+                <line x1="40" y1="240" x2="440" y2="240"/>
+                <line x1="240" y1="40" x2="240" y2="440"/>
+              </g>
+
+              <!-- slice indicator (slides vertically) -->
+              <g class="hero__slice">
+                <line x1="40" y1="240" x2="440" y2="240" stroke="#A8201A" stroke-width="1.2"/>
+                <line x1="240" y1="40" x2="240" y2="440" stroke="#A8201A" stroke-width="0.6" opacity="0.4"/>
+                <circle class="hero__slice-dot" cx="40"  cy="240" r="3" fill="#A8201A"/>
+                <circle class="hero__slice-dot" cx="440" cy="240" r="3" fill="#A8201A"/>
+              </g>
+
+              <!-- pulse rings (concentric, growing) -->
+              <g>
+                <circle class="hero__pulse" cx="240" cy="240" r="40" fill="none" stroke="#A8201A" stroke-width="0.8"/>
+                <circle class="hero__pulse" cx="240" cy="240" r="40" fill="none" stroke="#A8201A" stroke-width="0.8" style="animation-delay: 2s"/>
+              </g>
+
+              <!-- center crosshair (patient position) -->
+              <g>
+                <circle cx="240" cy="240" r="3" fill="currentColor"/>
+                <line x1="225" y1="240" x2="255" y2="240" stroke="currentColor" stroke-width="0.8"/>
+                <line x1="240" y1="225" x2="240" y2="255" stroke="currentColor" stroke-width="0.8"/>
+              </g>
+
+              <!-- corner labels (mono) -->
+              <g font-family="JetBrains Mono, monospace" font-size="9" fill="currentColor" letter-spacing="0.12em" opacity="0.45">
+                <text x="40"  y="32">N · 0°</text>
+                <text x="440" y="32" text-anchor="end">B₀ · 1.5T</text>
+                <text x="40"  y="458">FOV 256</text>
+                <text x="440" y="458" text-anchor="end">SLICE 04</text>
+              </g>
+            </svg>
+          </div>
+          <div class="hero__figure-caption">
+            <em>Fig. I</em> <strong>Scanner bore, schematic.</strong> Field lines and an imaging slice, drawn for THE MR·Q.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 统计 · BY THE NUMBERS -->
+  <section class="section--sm">
+    <div class="container">
+      <div class="stats" id="stats"></div>
+    </div>
+  </section>
+
+  <!-- 精选文章 · IN THIS ISSUE -->
+  <section class="section section--rule-top">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-head__eyebrow">§ IN THIS ISSUE</span>
+          <h2 class="section-head__title">本期 <strong>精选</strong></h2>
+        </div>
+        <a class="section-head__action" href="articles.html">查看全部文章 →</a>
+      </div>
+      <div class="grid grid-2" id="featured"></div>
+    </div>
+  </section>
+
+  <!-- 最新文章 + 分类入口 · DISPATCHES + DEPARTMENTS -->
+  <section class="section section--rule-top">
+    <div class="container">
+      <div class="grid-split">
+        <div>
+          <div class="section-head">
+            <div>
+              <span class="section-head__eyebrow">§ DISPATCHES</span>
+              <h2 class="section-head__title">最新 <strong>通讯</strong></h2>
+            </div>
+            <a class="section-head__action" href="articles.html">查看全部 →</a>
+          </div>
+          <div class="latest-list" id="latest"></div>
+        </div>
+        <aside>
+          <div class="section-head">
+            <div>
+              <span class="section-head__eyebrow">§ DEPARTMENTS</span>
+              <h2 class="section-head__title">主题 <strong>分类</strong></h2>
+            </div>
+          </div>
+          <div class="cat-list" id="categories"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA · BACK COVER -->
+  <section class="section">
+    <div class="container">
+      <div class="cta reveal">
+        <span class="cta__kicker">§ BACK COVER · 订阅</span>
+        <h2 class="cta__title">订阅 <em>THE MR·Q</em></h2>
+        <p class="cta__desc">通过 RSS 订阅,第一时间获取磁共振成像领域的新文章、案例解读与前沿资讯。
+        每一期都像翻开一本新的期刊。</p>
+        <div class="cta__actions">
+          <a class="btn btn--primary btn--lg" href="rss.xml">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.5" fill="currentColor"/></svg>
+            订阅 RSS
+          </a>
+          <a class="btn btn--ghost btn--lg" href="articles.html">浏览全部文章</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 · COLOPHON -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__col site-footer__brand">
+          <a class="site-logo" href="index.html">
+            <span class="site-logo__text">
+              <span>MR<em>·</em>Q</span>
+              <small>磁共振学刊</small>
+            </span>
+          </a>
+          <p>系统性整理磁共振成像的物理原理、扫描序列、临床应用与前沿技术,服务于影像医师、技师、研究者与医学生。</p>
+          <div class="site-footer__colophon">
+            <span class="site-footer__colophon-mark"></span>
+            <span>SET IN FRAUNCES &amp; PUBLIC SANS</span>
+          </div>
+        </div>
+        <div class="site-footer__col">
+          <h4>站点 · SECTIONS</h4>
+          <ul>
+            <li><a href="index.html">EDITORIAL · 卷首</a></li>
+            <li><a href="articles.html">ARTICLES · 全部文章</a></li>
+            <li><a href="archive.html">ARCHIVE · 归档</a></li>
+            <li><a href="about.html">COLOPHON · 版权页</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>分类 · DEPARTMENTS</h4>
+          <ul>
+            <li><a href="articles.html?cat=basics">基础原理</a></li>
+            <li><a href="articles.html?cat=sequences">成像序列</a></li>
+            <li><a href="articles.html?cat=clinical">临床应用</a></li>
+            <li><a href="articles.html?cat=safety">安全规范</a></li>
+            <li><a href="articles.html?cat=frontier">前沿技术</a></li>
+            <li><a href="articles.html?cat=cases">案例分析</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>资源 · RESOURCES</h4>
+          <ul>
+            <li><a href="rss.xml">RSS · 订阅源</a></li>
+            <li><a href="sitemap.xml">SITEMAP · 站点地图</a></li>
+            <li><a href="404.html">找不到内容?</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <div>© <span id="year"></span> THE MR·Q · 内容仅供学习参考,不构成医疗建议。</div>
+        <div>Set in <a href="https://fonts.google.com/specimen/Fraunces" rel="noopener">Fraunces</a> &amp; <a href="https://fonts.google.com/specimen/Public+Sans" rel="noopener">Public Sans</a> · Built with 原生 HTML · CSS · JavaScript</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

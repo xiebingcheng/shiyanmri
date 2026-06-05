@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文章已迁移 · THE MR·Q</title>
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url=articles.html">
+  <style>
+    body {
+      font-family: "Public Sans", -apple-system, sans-serif;
+      display: grid; place-items: center;
+      min-height: 80vh; margin: 0; padding: 24px;
+      background: #F5EFE0; color: #1A1612;
+    }
+    main { text-align: center; max-width: 480px; }
+    h1 { font-family: "Instrument Serif", Georgia, serif; font-size: 32px; font-weight: 400; margin: 0 0 16px; font-style: italic; }
+    p { line-height: 1.7; margin: 0 0 24px; }
+    a { color: #B85C00; border-bottom: 1px solid currentColor; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>文章已迁移</h1>
+    <p>所有文章现在位于 <code>articles/{slug}.html</code> 真静态文件。<br>如果浏览器没有自动跳转,点下面:</p>
+    <p><a href="articles.html">→ 跳到所有文章列表</a></p>
+  </main>
+  <script>setTimeout(() => location.replace('articles.html'), 100);</script>
+</body>
+</html>
